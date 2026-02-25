@@ -1,0 +1,58 @@
+export const blogs = [
+    {
+        id: 1,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Profitable business makes your profit Best Solution",
+        image: "/images/products/blogs/Shion Fixation.jpg",
+    },
+    {
+        id: 2,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Details Profitable business makes your profit",
+        image: "/images/products/blogs/Ashion Fixation.jpg",
+    },
+    {
+        id: 3,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "One Profitable business makes your profit",
+        image: "/images/products/blogs/Fixation.jpg",
+    },
+    {
+        id: 4,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Me Profitable business makes your profit",
+        image: "/images/products/product/healthyfood-1.jpg",
+    },
+    {
+        id: 5,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Details business makes your profit",
+        image: "/images/products/product/healthyfood-2.jpg",
+    },
+    {
+        id: 6,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Firebase business makes your profit",
+        image: "/images/products/product/healthyfood-3.jpg",
+    },
+    {
+        id: 7,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Netlify business makes your profit",
+        image: "/images/products/product/vitamin-1.jpg",
+    },
+    {
+        id: 8,
+        date: "15 Sep, 2023",
+        category: "Modern Fashion",
+        title: "Profitable business makes your profit",
+        image: "/images/products/product/vitamin-2.jpg",
+    },
+];
